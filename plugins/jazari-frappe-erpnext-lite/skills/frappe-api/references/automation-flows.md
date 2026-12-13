@@ -19,12 +19,12 @@ It arrived in Frappe **v16.36**. A site older than that has no `Automation Flow`
 offer a Notification, a Webhook or an Assignment Rule instead.
 
 This file was checked against a live Frappe **16.56** site on 2026-11-14: every call below was run
-and behaved as written. The official pages are bundled:
+and behaved as written. The official pages:
 
-- `docs/framework/framework-01.md` lines 125–221 — overview, run history, settings
-- `docs/framework/framework-01.md` lines 547–667
-- `docs/framework/framework-01.md` lines 395–545
-- `docs/framework/framework-01.md` lines 223–393 — for app developers
+- https://docs.frappe.io/framework/automations — overview, run history, settings
+- https://docs.frappe.io/framework/automations/triggers-and-conditions
+- https://docs.frappe.io/framework/automations/steps-and-actions
+- https://docs.frappe.io/framework/automations/extending-automations — for app developers
 
 ## Use the simplest tool that does the job
 
@@ -65,7 +65,7 @@ and never use **Run Script** unless the user asked for a script by name and is a
 
 ## The calls, as tested
 
-The paths are the ordinary document calls from `adapters/api.md`, plus three methods.
+The paths are the ordinary document calls (`${CLAUDE_PLUGIN_ROOT}/skills/frappe-connect/references/adapters/calls.md`), plus three methods.
 
 | Step | Call |
 |---|---|
@@ -137,7 +137,7 @@ site rather than trusting this table alone.
   number) and `branch` (`If` or `Else`).
 - Text parameters accept `{{ doc.fieldname }}`. Recipients accept `@owner` and `@assignees`.
 - To act on a linked record instead of the one that triggered the flow, declare it under
-  `relationships` and set the step's `target`. The bundled *Steps and Actions* page shows how.
+  `relationships` and set the step's `target`. The official *Steps and Actions* page shows how.
 
 ## Who the flow acts as
 

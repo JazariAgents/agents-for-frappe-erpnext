@@ -1,10 +1,10 @@
-Jazari Agents for Frappe & ERPNext Lite · v1.1.12
+Jazari Agents for Frappe & ERPNext Lite · v1.1.13
 
 # Nine agents that run your Frappe stack
 
 Build apps on the Frappe framework, and run the business on top of it — ERPNext accounting, stock and manufacturing, Frappe HR payroll, CRM, Helpdesk, Insights, the website, bench and Frappe Cloud. In English and Arabic.
 
-This is the **Lite** edition, made for Claude's plugin directory: the same knowledge and the same rules as the full edition, with no code of its own. The full edition, with a one-page dashboard and its safety rules locked in code, is at [github.com/JazariAgents/agents-for-frappe-erpnext](https://github.com/JazariAgents/agents-for-frappe-erpnext).
+This is the **Lite** edition, made for Claude's plugin directory: the same knowledge and the same rules as the full edition, with no code of its own. The agents read Frappe's documentation online instead of carrying a copy of it. The full edition, with a one-page dashboard and its safety rules locked in code, is at [github.com/JazariAgents/agents-for-frappe-erpnext](https://github.com/JazariAgents/agents-for-frappe-erpnext).
 
 ## Install in two minutes
 
@@ -35,21 +35,22 @@ The same nine faces across every Jazari Agents product. Each one owns a set of s
 | **Anees** | Customers, Support & People: leads and deals, tickets and SLAs, employees, leave, attendance and payroll. |
 | **Urwah** | API, Bench & Automation: the connection, webhooks and background jobs, the bench CLI, backups, and putting things back. |
 
-Full profiles: [Agents (English)](manual/Agents-EN.md) · [الوكلاء (بالعربية)](manual/Agents-AR.md)
+Full profiles: [Agents (English)](https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Agents-EN.md) · [الوكلاء (بالعربية)](https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Agents-AR.md)
 
-## The documentation comes with it
+## The documentation, read at the source
 
-**1,612 pages of Frappe's official documentation are bundled inside the plugin**, in the `docs/` folder — the framework, ERPNext, HR, CRM, Helpdesk, Insights, Cloud, Lending, Learning, Education, Books, Wiki, Drive, Builder and Studio, exactly as Frappe publishes them. Every capability in every skill points at the page it came from, so the agents read the real instructions instead of recalling them. Each file keeps Frappe's own front matter, including the date that page was last updated — so when your site disagrees with the documentation, the agents can tell you how old the page is instead of guessing.
+Every capability in every skill names the official Frappe page it came from, across the framework, ERPNext, HR, CRM, Helpdesk, Insights, Cloud, Lending, Learning, Builder and the rest, and the agents read that page online before they act instead of recalling it. When your site disagrees with the page, they tell you how old the page is instead of guessing. The full edition carries 1,612 of these pages inside the plugin, for offline use.
 
 ## What you will need
 
 - **A Frappe site on v16** — self-hosted or on Frappe Cloud. ERPNext, HR, CRM, Helpdesk and the rest are optional; the agents detect which apps you actually have. Older sites can be worked through the interface.
 - **A sign-in, not a key.** Frappe's MCP server (v16.53 or later) signs you in in your browser; so can frappectl. If you would rather not connect anything, say "skip" and the agents work through the interface with you.
+- **Web access in your Claude app**, so the agents can read Frappe's pages at docs.frappe.io.
 - **For bench commands** — terminal or SSH access to your own server. On Frappe Cloud the dashboard replaces this.
 
 ## Your sign-in and your privacy
 
-This edition never handles an API key, a secret or a password. You sign in with Frappe's own tools, and every action runs with your own permissions on your site. The `.frappe/` folder in your workspace holds the connection details (never a key), the safety copies and the logs, and nothing in it is sent anywhere. If you paste a key into the chat anyway, the agent will not use it and will suggest generating a new one.
+This edition never handles an API key, a secret or a password. You sign in with Frappe's own tools, and every action runs with your own permissions on your site. The `.frappe/` folder in your workspace holds the connection details (never a key), the safety copies and the logs, and nothing in it is sent anywhere. The agents also read Frappe's public documentation at docs.frappe.io; nothing from your site goes into those requests. If you paste a key into the chat anyway, the agent will not use it and will suggest generating a new one.
 
 ## Safety — the part worth reading
 
@@ -69,19 +70,19 @@ Every change is appended to `.frappe/audit.log`, and every request you make — 
 
 | Support | Open an issue at github.com/JazariAgents/agents-for-frappe-erpnext/issues and say you use the Lite edition. |
 |---|---|
-| Licence | MIT licence: free to use, change and share, including commercially, as long as the copyright notice is kept; see `LICENSE.txt`. The pages in `docs/` are copies of Frappe's documentation, © Frappe Technologies and contributors, under CC BY-SA; see `docs/LICENSE.md`. Frappe, ERPNext and the other product names belong to Frappe Technologies; this plugin is an independent product and is not affiliated with or endorsed by them. |
+| Licence | MIT licence: free to use, change and share, including commercially, as long as the copyright notice is kept; see `LICENSE.txt`. Short passages quoted from Frappe's documentation, © Frappe Technologies and contributors, stay under CC BY-SA; see `NOTICE.md`. Frappe, ERPNext and the other product names belong to Frappe Technologies; this plugin is an independent product and is not affiliated with or endorsed by them. |
 
 ## What is in this build
 
-| Version | Jazari Agents for Frappe & ERPNext Lite v1.1 (plugin 1.1.12), built from the full edition 1.1.11 |
+| Version | Jazari Agents for Frappe & ERPNext Lite v1.1 (plugin 1.1.13), built from the full edition 1.1.11 |
 |---|---|
-| Built against | Frappe Framework v16.32.0 / ERPNext v16.33.0 (docs fetched 2026-08-31) |
+| Built against | Frappe Framework v16.32.0 / ERPNext v16.33.0 (reference pages read 2026-08-31) |
 | Capabilities | 335 documented, every one traced to an official Frappe documentation page, plus a read-only overview of the business in the chat |
-| Bundled documentation | 1,612 pages, offline, in `docs/` |
+| Documentation | Read online from docs.frappe.io; not bundled in this edition |
 | Code | None: no scripts, no hooks |
-| Verified | Details: the manual, "What was tested". |
+| Verified | Details: [the manual, "What was tested"](https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Manual-EN.md#what-was-tested-and-what-was-not). |
 | Languages | English · العربية |
 
-📖 Ask any agent **"show the manual"** at any time — or open [the manual](manual/Manual-EN.md) / [الدليل بالعربية](manual/Manual-AR.md).
+📖 Ask any agent **"show the manual"** at any time — or open [the manual](https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Manual-EN.md) / [الدليل بالعربية](https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Manual-AR.md).
 
 Jazari Agents for Frappe & ERPNext Lite v1.1 · Jazari Agents · reference pages 2026-08-31. Not affiliated with Frappe Technologies. Frappe, ERPNext and related names belong to their owners.

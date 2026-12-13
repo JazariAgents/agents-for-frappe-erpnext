@@ -12,11 +12,11 @@ directory: use the dashboard equivalents in the frappe-cloud skill.
 
 ## Commands used by this skill
 
-| Capability | Command | Destroys? | Bundled page (read this) |
+| Capability | Command | Destroys? | Official page (read this) |
 |---|---|---|---|
-| Create a new Frappe app | `bench new-app {app}` | no | `docs/framework/framework-23.md` lines 396–492 |
-| Create a new site for an app | `bench new-site {site} --install-app {app}` | no | `docs/framework/framework-23.md` lines 179–394 |
-| Bundle app assets | `bench build --app {app}` | no | `docs/framework/framework-07.md` lines 979–1224 |
+| Create a new Frappe app | `bench new-app {app}` | no | https://docs.frappe.io/framework/user/en/tutorial/create-an-app |
+| Create a new site for an app | `bench new-site {site} --install-app {app}` | no | https://docs.frappe.io/framework/user/en/tutorial/create-a-site |
+| Bundle app assets | `bench build --app {app}` | no | https://docs.frappe.io/framework/user/en/basics/asset-bundling |
 
 ## The three that end sites
 

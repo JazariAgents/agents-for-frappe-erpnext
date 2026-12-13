@@ -4,9 +4,11 @@ Run ERPNext and the other Frappe apps by talking to Claude. Nine specialist agen
 really done, ask before they change anything, and keep a copy of what they change. Everything works in
 English and Arabic.
 
-This is the **Lite** edition, made for Claude's plugin directory: the same skills, agents and bundled
-documentation as the full edition, with no code of its own. The full edition, with a one-page dashboard
-and its safety rules locked in code, is at https://github.com/JazariAgents/agents-for-frappe-erpnext.
+This is the **Lite** edition, made for Claude's plugin directory: the same skills, agents and know-how as
+the full edition, with no code of its own, and small enough for the directory: instead of carrying a copy of
+Frappe's documentation, the agents read each official page online. The full edition, with the documentation
+bundled, a one-page dashboard and its safety rules locked in code, is at
+https://github.com/JazariAgents/agents-for-frappe-erpnext.
 
 This is an independent, MIT-licensed project by Jazari Agents. It is not made or endorsed by Frappe
 Technologies. Frappe and ERPNext are their trademarks.
@@ -32,6 +34,7 @@ Technologies. Frappe and ERPNext are their trademarks.
 - For changes to your data: Claude Code or the Code tab of the Claude desktop app, started in your working
   folder, so the safety copies and the `CLAUDE.md` note have a home. Cowork has not been tested with the
   note yet.
+- Web access in your Claude app, so the agents can read Frappe's official pages at docs.frappe.io.
 - Your own Claude subscription.
 
 ## Start
@@ -64,8 +67,9 @@ a second check.
 
 - **It runs** nothing of its own: no scripts, no hooks. Claude uses the connections you set up (Frappe's
   MCP server, or `frappectl` and `bench` commands that your Claude app asks you to allow).
-- **It sends** requests only to the Frappe site you connect, through those connections. Nothing is sent
-  to Jazari Agents or anyone else. There is no telemetry.
+- **It sends** requests to the Frappe site you connect, through those connections. It also reads Frappe's
+  public documentation at docs.frappe.io with Claude's web tools; nothing from your site goes into those
+  requests. Nothing is sent to Jazari Agents or anyone else. There is no telemetry.
 - **It stores** everything in a `.frappe/` folder inside your own working folder: the connection details
   (never a key or a password), snapshots, and the logs. With your OK it also adds one marked note to
   `CLAUDE.md` in that folder; it changes nothing else in that file.
@@ -73,18 +77,18 @@ a second check.
 ## What is inside
 
 - 24 skills: the full edition's 23, plus `frappe-safe-change`, which holds the safety steps for every
-  change. Most carry step-by-step guides for the connection and for the browser; the bench guides cover
-  the server.
-- 1,612 pages of official Frappe documentation in `docs/`, so the agent reads the real page instead of
-  guessing. They are packed into a few files per product, and `docs/INDEX.md` says which file and lines hold
-  each page. They are Frappe's, under CC BY-SA; see `NOTICE.md`.
-- A manual in English and Arabic (`manual/`): ask any agent to "show the manual".
+  change. Each skill's capability table names, for every capability, the record type or call and the
+  official Frappe page it was built from; the agent reads that page online instead of guessing. The bench
+  guides cover the server, and payroll, loans and data import carry recipes tested on a live site.
+- A manual in English and Arabic, on GitHub: https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Manual-EN.md (ask any agent "show the
+  manual").
 
 ## Lite or full?
 
 | | Lite | Full |
 |---|---|---|
-| Skills, agents and documentation | All | All |
+| Skills and agents | All | All |
+| Frappe's documentation | Read online, page by page | 1,612 pages bundled, readable offline |
 | Connects through | Frappe's MCP server, frappectl, the interface, bench | The same, plus an API-key helper |
 | Snapshot and your yes before a change | Rules Claude follows, reached through a note in your `CLAUDE.md` | The same rules, plus two locks in code |
 | Dashboard | A table of counts in the chat | Jazari Pulse, a one-page dashboard with six screens |
@@ -94,7 +98,7 @@ Install one of them, not both.
 
 ## What was tested
 
-See the manual, "What was tested, and what was not".
+See the manual, "What was tested, and what was not": https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Manual-EN.md
 
 ## Help
 
@@ -104,5 +108,5 @@ in that repository.
 
 ## Licence
 
-MIT for the plugin (`LICENSE.txt`). The bundled documentation in `docs/` is CC BY-SA, by Frappe
-Technologies and contributors (`NOTICE.md`).
+MIT for the plugin (`LICENSE.txt`). The short passages quoted from Frappe's documentation stay under
+CC BY-SA, by Frappe Technologies and contributors (`NOTICE.md`).

@@ -12,9 +12,9 @@ directory: use the dashboard equivalents in the frappe-cloud skill.
 
 ## Commands used by this skill
 
-| Capability | Command | Destroys? | Bundled page (read this) |
+| Capability | Command | Destroys? | Official page (read this) |
 |---|---|---|---|
-| Diagnose the scheduler | `bench --site {site} doctor` | no | `docs/framework/framework-11.md` lines 514–550 |
+| Diagnose the scheduler | `bench --site {site} doctor` | no | https://docs.frappe.io/framework/user/en/bench/guides/diagnosing-the-scheduler |
 
 ## The three that end sites
 

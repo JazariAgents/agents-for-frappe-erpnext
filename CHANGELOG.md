@@ -1,5 +1,27 @@
 # Changelog
 
+## Lite 1.1.13 — small enough for Claude's plugin directory (2026-12-13)
+
+The Lite edition only; the full edition stays at 1.1.11.
+
+- Claude's plugin directory now accepts plugins with more than 500 KiB of text only from organizations
+  Anthropic has verified, and refused Lite 1.1.12 (7 MB, almost all of it Frappe's documentation). Lite no
+  longer bundles the documentation: every capability names its official page, and the agents read that page
+  online before they act. If a page cannot be reached they say so and work from the skill and the site's own
+  field list. The plugin is now 84 files and about 450 KB.
+- The per-skill API and Desk walkthroughs (`api.md`, `browser.md`) are gone from Lite. What only they held is
+  kept: one shared `frappe-connect/references/adapters/calls.md` (the calls through MCP and frappectl, Settings,
+  reports, returns, paging, errors, the v16 submit quirk and the tested document-chain mappers); the recipes
+  for payroll, loans and data import, tested on a live site (`references/recipe.md`); the report filters
+  (`frappe-reports/references/adapters/reports.md`); and each capability's DocType or call, now a column of
+  its capability table.
+- The manual moved out of the plugin, to [`lite-manual/`](lite-manual/Manual-EN.md) in this repository. Ask
+  any agent "show the manual" and it points there.
+- The guardrails at the top of every skill say the same rules in fewer words; `frappe-safe-change` and the
+  `CLAUDE.md` note are unchanged.
+- Fixed: the payroll recipe still said a safety check in code would refuse a step; Lite has none, so it now
+  says to take the snapshot first.
+
 ## Lite 1.1.12 — the documentation in fewer files (2026-11-15)
 
 The Lite edition only; the full edition stays at 1.1.11.

@@ -4,7 +4,7 @@
 
 - when this applies
 - what the server gives you
-- how the calls in `api.md` map to MCP tools
+- how the calls in `calls.md` map to MCP tools
 - lists and paging
 - writing through MCP: what the server does not do for you
 - what MCP cannot do
@@ -16,7 +16,7 @@ API key is pasted anywhere, and every call runs with that user's own permissions
 
 Source: https://docs.frappe.io/framework/guides-integration/mcp (read 2026-11-14). Frappe marks the
 MCP server **beta**; tool names and behaviour can change. If a tool listed here is missing or
-behaves differently, say so and fall back to `frappectl.md`, or to the Desk (`browser.md`).
+behaves differently, say so and fall back to `frappectl.md`, or to the Desk with the user.
 
 ## When this applies
 
@@ -42,12 +42,12 @@ Frappe MCP tools (`search_doctypes`, `get_doctype_schema`, `list_documents` and 
 | `call_method` | call a whitelisted method by dotted path |
 | `call_document_method` | run a method on one document, such as `submit` or `cancel` |
 
-## How the calls in `api.md` map
+## How the calls in `calls.md` map
 
-Every skill's `api.md` names a DocType and a REST call for each capability. Keep the DocType, swap
+Each skill's capability table names a DocType or a REST call for each capability. Keep the DocType, swap
 the call:
 
-| `api.md` says | Through MCP |
+| The REST call | Through MCP |
 |---|---|
 | `GET /api/v2/doctype/{doctype}/meta` | `get_doctype_schema` |
 | `GET /api/v2/document/{doctype}` (list) | `list_documents` |
@@ -57,10 +57,10 @@ the call:
 | `PUT /api/v2/document/{doctype}/{name}` | `update_document` |
 | `DELETE /api/v2/document/{doctype}/{name}` | `delete_document` |
 | `.../method/submit`, `.../method/cancel` | `call_document_method` with `submit` or `cancel`. For **Journal Entry** and **Stock Reconciliation** that is refused on v16: use `call_method` with `frappe.client.submit` (`{"doc": <document>}`) or `frappe.client.cancel` (`{"doctype", "name"}`) |
-| a mapper such as `make_delivery_note` (see the module's `api.md`) | `call_method` with `{"source_name": "<earlier document>"}`, then `create_document` with the answer |
+| a mapper such as `make_delivery_note` (see `calls.md`) | `call_method` with `{"source_name": "<earlier document>"}`, then `create_document` with the answer |
 | `GET` or `POST /api/v2/method/{dotted.path}` | `call_method` |
 
-The rule from `api.md` still holds and is easier here: **read the schema first, never guess a field
+The rule from `calls.md` still holds and is easier here: **read the schema first, never guess a field
 name.** `get_doctype_schema` also tells you whether this user may create, write, submit or delete,
 so check it before promising an action.
 
@@ -98,7 +98,7 @@ deletes a record together with every record linked to it — treat any request f
 ## What MCP cannot do
 
 - **Reports are not documents.** There is no report tool, but `call_method` with
-  `frappe.desk.query_report.run` runs one (see **frappe-reports**, `api.md`; checked on 2026-11-15).
+  `frappe.desk.query_report.run` runs one (see **frappe-reports**, `reports.md`; checked on 2026-11-15).
   `frappectl report run` and the Desk work too.
 - **No bench.** Site backups, restores, migrations and app installs run on the server.
 - **No files.** Uploading or downloading attachments needs `frappectl file` or the Desk.

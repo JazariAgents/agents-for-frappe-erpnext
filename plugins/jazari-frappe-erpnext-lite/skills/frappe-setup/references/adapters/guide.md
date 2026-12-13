@@ -7,7 +7,7 @@
 
 These are not buttons. They are decisions and concepts where Frappe's behaviour depends on a choice the
 user has to make — and the wrong choice is expensive to reverse later. Claude explains the options from
-the documentation, asks which case applies, and then acts through `api.md` or `browser.md` on the records
+the documentation, asks which case applies, and then acts through the connection or the Desk on the records
 that follow from the answer.
 
 ## Topics
@@ -15,5 +15,5 @@ that follow from the answer.
 ### Run the ERPNext getting-started checklist
 - **What the page says:** Getting started with ERPNext can seem overwhelming, but focusing on these steps will help you set up and integrate the system effectively. Here’s a streamlined approach to kickstart your ERPNext journey.
 - **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
-- **Full page, bundled offline:** `docs/erpnext/erpnext-27.md` lines 388–432  (https://docs.frappe.io/erpnext/getting-started-with-erpnext)
+- **Official page:** https://docs.frappe.io/erpnext/getting-started-with-erpnext
 

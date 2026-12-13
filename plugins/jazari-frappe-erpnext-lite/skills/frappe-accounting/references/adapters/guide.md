@@ -7,7 +7,7 @@
 
 These are not buttons. They are decisions and concepts where Frappe's behaviour depends on a choice the
 user has to make — and the wrong choice is expensive to reverse later. Claude explains the options from
-the documentation, asks which case applies, and then acts through `api.md` or `browser.md` on the records
+the documentation, asks which case applies, and then acts through the connection or the Desk on the records
 that follow from the answer.
 
 ## Topics
@@ -20,5 +20,5 @@ that follow from the answer.
   2. Confirm the transaction Currency and Exchange Rate
   3. Select a Price List and verify its currency and conversion rate
 - **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
-- **Full page, bundled offline:** `docs/erpnext/erpnext-38.md` lines 3–178  (https://docs.frappe.io/erpnext/multi-currency-accounting)
+- **Official page:** https://docs.frappe.io/erpnext/multi-currency-accounting
 

@@ -8,16 +8,16 @@ Owner: **Anees** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Mark attendance** (`hr.attendance`, api mode) — SNAPSHOT FIRST, reversible
-   read: `docs/frappe-hr/frappe-hr-01.md` lines 537–612   (https://docs.frappe.io/hr/attendance)
+   read: https://docs.frappe.io/hr/attendance
 2. **Build a salary structure** (`hr.salarystructure`, browser mode) — SNAPSHOT FIRST, reversible
-   read: `docs/frappe-hr/frappe-hr-09.md` lines 82–177   (https://docs.frappe.io/hr/salary-structure)
+   read: https://docs.frappe.io/hr/salary-structure
 3. **Run payroll** (`hr.payrollentry`, api mode) — SNAPSHOT FIRST, irreversible
-   read: `docs/frappe-hr/frappe-hr-07.md` lines 963–1071   (https://docs.frappe.io/hr/payroll-entry)
+   read: https://docs.frappe.io/hr/payroll-entry
 4. **Issue salary slips** (`hr.salaryslip`, api mode) — SNAPSHOT FIRST, irreversible
-   read: `docs/frappe-hr/frappe-hr-08.md` lines 785–857   (https://docs.frappe.io/hr/salary-slip)
+   read: https://docs.frappe.io/hr/salary-slip
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly
 - HTTP 429: the site's rate limit was hit; back off and tell the user (see `api.ratelimit`)
 - a submitted document cannot be edited: amend or cancel it instead, and say so before acting
-- the site runs v14 or older: this edition cannot reach it through MCP or frappectl; work through the Desk (`browser.md`)
+- the site runs v14 or older: this edition cannot reach it through MCP or frappectl; work through the Desk with the user

@@ -152,15 +152,17 @@ Google Fonts when you open it; everything else is inside the file.
 
 | | **Full** (`jazari-frappe-erpnext`) | **Lite** (`jazari-frappe-erpnext-lite`) |
 |---|---|---|
-| Skills, agents, 1,612 bundled pages | All | All, plus one that holds the safety steps |
+| Skills and agents | All | All, plus one that holds the safety steps |
+| Frappe's documentation | 1,612 pages bundled, readable offline | Read online, from the page each capability names |
 | Snapshot and your yes before a change | Locked in code | Rules Claude follows, through a note it adds to your `CLAUDE.md` |
 | API key | Through a local helper that never shows it | Never: you sign in with Frappe's MCP server or frappectl |
 | Dashboard | Jazari Pulse, one page with six screens | A table of counts in the chat |
 | Needs Python | For the locks, the key helper and the dashboard | No |
 
-The Lite edition exists for Claude's plugin directory, which for now accepts plugins that carry code only
-from organizations Anthropic has verified. Install one of them, not both. Lite from here:
-`/plugin install jazari-frappe-erpnext-lite@jazari-agents`.
+The Lite edition exists for Claude's plugin directory, which for now accepts plugins that carry code, or more
+than 500 KiB of text, only from organizations Anthropic has verified. Install one of them, not both. Lite from
+here: `/plugin install jazari-frappe-erpnext-lite@jazari-agents`. Its manual is in
+[`lite-manual/`](lite-manual/Manual-EN.md).
 
 ## Your first five minutes
 

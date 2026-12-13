@@ -1,7 +1,7 @@
 {
   "pack_version": "1.1.11",
   "knowledge": {
-    "what": "the capability tables, walkthroughs and 1,607 of the 1,612 bundled documentation pages",
+    "what": "the capability tables and walkthroughs, and the official documentation pages they were written from",
     "date": "2026-08-31",
     "frappe": "16.32.0",
     "erpnext": "16.33.0"
@@ -79,7 +79,7 @@
       "app": "erpnext",
       "since": "16.52.0",
       "covered": true,
-      "what": "In BOM, Work Order and Job Card, Track Semi Finished Goods / Make in Stages was renamed (Produce Item per Operation, or Produce an Item at Each Operation, depending on the patch). The manufacturing skill uses the unchanged field name and reads the label from the screen; older bundled pages still show the old name."
+      "what": "In BOM, Work Order and Job Card, Track Semi Finished Goods / Make in Stages was renamed (Produce Item per Operation, or Produce an Item at Each Operation, depending on the patch). The manufacturing skill uses the unchanged field name and reads the label from the screen; older documentation pages still show the old name."
     },
     {
       "app": "frappe",

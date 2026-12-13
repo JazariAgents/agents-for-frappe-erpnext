@@ -6,7 +6,7 @@
 - first two commands, every session
 - signing in
 - read-only and writable profiles
-- how the calls in `api.md` map to commands
+- how the calls in `calls.md` map to commands
 - reports and read-only SQL
 - writing through frappectl: what the tool does not do for you
 - errors
@@ -77,8 +77,7 @@ write the key allows will go through. Treat it exactly like a writable profile. 
 variables yourself and never write a key into a command.
 
 Never put a key or secret in a command, a file or the chat. If `frappectl` is not installed, tell the
-user the install command (`uv tool install frappectl` or `pip install frappectl`) and let them run
-it; do not install software on their machine yourself.
+user to install the `frappectl` package from PyPI themselves, with uv or pip; do not install software on their machine yourself.
 
 ## Read-only and writable profiles
 
@@ -92,11 +91,11 @@ it; do not install software on their machine yourself.
 - Recommend that production stays read-only and changes go through a separate writable profile the
   user switches to on purpose.
 
-## How the calls in `api.md` map
+## How the calls in `calls.md` map
 
-Keep the DocType from the skill's `api.md`, swap the call:
+Keep the DocType from the skill's capability table, swap the call:
 
-| `api.md` says | Command |
+| The REST call | Command |
 |---|---|
 | `GET /api/v2/doctype/{doctype}/meta` | `frappectl doctype show "<DocType>" --json` |
 | `GET /api/v2/document/{doctype}` (list) | `frappectl doc list "<DocType>" -f field=value --fields a,b,c --json` |
@@ -106,7 +105,7 @@ Keep the DocType from the skill's `api.md`, swap the call:
 | `PUT /api/v2/document/{doctype}/{name}` | `frappectl doc update "<DocType>" <name> --set field=value` |
 | `DELETE /api/v2/document/{doctype}/{name}` | `frappectl doc delete "<DocType>" <name>` |
 | submit, cancel, amend | `frappectl doc submit|cancel|amend "<DocType>" <name>`. For **Journal Entry** and **Stock Reconciliation** that is refused on v16: `frappectl api method/frappe.client.submit --input -` with `{"doc": <document>}` on standard input (cancel: `frappectl api method/frappe.client.cancel -F doctype="Journal Entry" -F name=<name> -X POST`) |
-| a mapper such as `make_delivery_note` (see the module's `api.md`) | `frappectl api method/<mapper> -F source_name=<name> -X POST`, then `doc create` with the answer on standard input |
+| a mapper such as `make_delivery_note` (see `calls.md`) | `frappectl api method/<mapper> -F source_name=<name> -X POST`, then `doc create` with the answer on standard input |
 | `GET` or `POST /api/v2/method/{dotted.path}` | `frappectl method call <dotted.path> -F key=value`, or `frappectl api method/<dotted.path> -X GET` |
 | find a method | `frappectl method search --query="<word>"`, `frappectl method show <dotted.path>` |
 
