@@ -4,7 +4,7 @@ Jazari Agents for Frappe & ERPNext Lite · v1.1.13
 
 Build apps on the Frappe framework, and run the business on top of it — ERPNext accounting, stock and manufacturing, Frappe HR payroll, CRM, Helpdesk, Insights, the website, bench and Frappe Cloud. In English and Arabic.
 
-This is the **Lite** edition, made for Claude's plugin directory: the same knowledge and the same rules as the full edition, with no code of its own. The agents read Frappe's documentation online instead of carrying a copy of it. The full edition, with a one-page dashboard and its safety rules locked in code, is at [github.com/JazariAgents/agents-for-frappe-erpnext](https://github.com/JazariAgents/agents-for-frappe-erpnext).
+This is the **Lite** edition, made for Claude's plugin directory: the same knowledge and the same rules as the full edition, with no code of its own. It points the agents to Frappe's documentation online instead of carrying a copy of it. The full edition, with a one-page dashboard and its safety rules locked in code, is at [github.com/JazariAgents/agents-for-frappe-erpnext](https://github.com/JazariAgents/agents-for-frappe-erpnext).
 
 ## Install in two minutes
 
@@ -39,7 +39,7 @@ Full profiles: [Agents (English)](https://github.com/JazariAgents/agents-for-fra
 
 ## The documentation, read at the source
 
-Every capability in every skill names the official Frappe page it came from, across the framework, ERPNext, HR, CRM, Helpdesk, Insights, Cloud, Lending, Learning, Builder and the rest, and the agents read that page online before they act instead of recalling it. When your site disagrees with the page, they tell you how old the page is instead of guessing. The full edition carries 1,612 of these pages inside the plugin, for offline use.
+Every capability in every skill names the official Frappe page it came from, across the framework, ERPNext, HR, CRM, Helpdesk, Insights, Cloud, Lending, Learning, Builder and the rest, and the agents are told to read that page online before anything non-trivial instead of recalling it. Ask what Frappe's page says and they fetch and quote it; routine changes are usually made from the skill and your site's own field list. When your site disagrees with the page, they tell you how old the page is instead of guessing. The full edition carries 1,612 of these pages inside the plugin, for offline use.
 
 ## What you will need
 
@@ -50,7 +50,7 @@ Every capability in every skill names the official Frappe page it came from, acr
 
 ## Your sign-in and your privacy
 
-This edition never handles an API key, a secret or a password. You sign in with Frappe's own tools, and every action runs with your own permissions on your site. The `.frappe/` folder in your workspace holds the connection details (never a key), the safety copies and the logs, and nothing in it is sent anywhere. The agents also read Frappe's public documentation at docs.frappe.io; nothing from your site goes into those requests. If you paste a key into the chat anyway, the agent will not use it and will suggest generating a new one.
+This edition never handles an API key, a secret or a password. You sign in with Frappe's own tools, and every action runs with your own permissions on your site. The `.frappe/` folder in your workspace holds the connection details (never a key), the safety copies and the logs, and nothing in it is sent anywhere. The agents also read Frappe's public documentation (docs.frappe.io, and a web search when a page has moved); nothing from your site goes into those requests. If you paste a key into the chat anyway, the agent will not use it and will suggest generating a new one.
 
 ## Safety — the part worth reading
 

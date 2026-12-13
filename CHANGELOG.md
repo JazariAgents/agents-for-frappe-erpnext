@@ -6,9 +6,9 @@ The Lite edition only; the full edition stays at 1.1.11.
 
 - Claude's plugin directory now accepts plugins with more than 500 KiB of text only from organizations
   Anthropic has verified, and refused Lite 1.1.12 (7 MB, almost all of it Frappe's documentation). Lite no
-  longer bundles the documentation: every capability names its official page, and the agents read that page
-  online before they act. If a page cannot be reached they say so and work from the skill and the site's own
-  field list. The plugin is now 84 files and about 450 KB.
+  longer bundles the documentation: every capability names its official page, and the agents are told to read
+  it online before anything non-trivial. Asked what a page says, they fetch and quote it; in the tests,
+  routine changes were made from the skill and the site's own field list without opening a page. The plugin is now 84 files and 484 KB of text.
 - The per-skill API and Desk walkthroughs (`api.md`, `browser.md`) are gone from Lite. What only they held is
   kept: one shared `frappe-connect/references/adapters/calls.md` (the calls through MCP and frappectl, Settings,
   reports, returns, paging, errors, the v16 submit quirk and the tested document-chain mappers); the recipes
