@@ -153,7 +153,7 @@ Google Fonts when you open it; everything else is inside the file.
 | | **Full** (`jazari-frappe-erpnext`) | **Lite** (`jazari-frappe-erpnext-lite`) |
 |---|---|---|
 | Skills and agents | All | All, plus one that holds the safety steps |
-| Frappe's documentation | 1,612 pages bundled, readable offline | Read online, from the page each capability names |
+| Frappe's documentation | 1,612 pages bundled, readable offline | Linked from each capability, not bundled |
 | Snapshot and your yes before a change | Locked in code | Rules Claude follows, through a note it adds to your `CLAUDE.md` |
 | API key | Through a local helper that never shows it | Never: you sign in with Frappe's MCP server or frappectl |
 | Dashboard | Jazari Pulse, one page with six screens | A table of counts in the chat |

@@ -15,7 +15,7 @@ that follow from the answer.
 ### Prepare and map legacy data
 - **What the page says:** Data exported from an older accounting system rarely matches ERPNext exactly. Preparing and mapping means cleaning that export and translating its customers, suppliers, accounts, tax codes, currencies, and identifiers into values ERPNext can import safely.
 - **It covers:** Freeze the source extract, Clean source records, Build mapping tables, Map the Chart of Accounts, Prepare outstanding invoices, Prepare the opening Trial Balance, Prepare stock and assets, Run pre-import checks
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/erpnext/prepare-and-map-legacy-data
 
 ### Validate a migration
@@ -24,6 +24,6 @@ that follow from the answer.
 - **Documented detail:**
   1. Master counts and mappings
   2. Imported document counts and totals
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/erpnext/validate-the-migration
 

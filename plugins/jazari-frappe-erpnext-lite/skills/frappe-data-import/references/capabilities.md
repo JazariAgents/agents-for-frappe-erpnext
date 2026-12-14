@@ -5,7 +5,7 @@
 - capability table (id, mode, destructive, source)
 - version notes
 
-Every row was confirmed against an official Frappe documentation page fetched on 2026-08-31 while this plugin was built. Nothing that could not be traced to a page is in this plugin at all. **DocType or call**: what to work with, made as `calls.md` in **frappe-connect** explains; **—**: read the page, then find the record type with `search_doctypes`.
+Every row was confirmed against an official Frappe documentation page fetched on 2026-08-31 while this plugin was built. Nothing that could not be traced to a page is in this plugin at all. **DocType or call**: what to work with, made as `calls.md` in **frappe-connect** explains; **—**: no single record type; find it with `search_doctypes`.
 
 | id | Capability | Mode | Destructive | Reversibility | DocType or call | Source URL |
 |---|---|---|---|---|---|---|

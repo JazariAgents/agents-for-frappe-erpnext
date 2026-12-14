@@ -1,4 +1,4 @@
-Jazari Agents for Frappe & ERPNext Lite · v1.1.13
+Jazari Agents for Frappe & ERPNext Lite · v1.1.14
 
 # The cast
 
@@ -193,4 +193,4 @@ Skills: `frappe-api`, `frappe-bench`, `frappe-cloud`, `frappe-connect`, `frappe-
 
 … and 43 more — see the manual.
 
-Jazari Agents for Frappe & ERPNext Lite v1.1.13 · Jazari Agents · 2026-11-14
+Jazari Agents for Frappe & ERPNext Lite v1.1.14 · Jazari Agents · 2026-11-14

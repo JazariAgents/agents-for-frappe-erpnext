@@ -12,7 +12,7 @@ directory: use the dashboard equivalents in the frappe-cloud skill.
 
 ## Commands used by this skill
 
-| Capability | Command | Destroys? | Official page (read this) |
+| Capability | Command | Destroys? | Official page |
 |---|---|---|---|
 | Back up a site | `bench --site {site} backup` | no | https://docs.frappe.io/framework/user/en/bench/reference/backup |
 | Restore a site from a backup | `bench --site {site} restore {path}` | YES — irreversible: replaces the whole database, take a fresh backup first | https://docs.frappe.io/framework/user/en/bench/reference/restore |

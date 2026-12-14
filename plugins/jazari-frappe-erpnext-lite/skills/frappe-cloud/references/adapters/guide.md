@@ -15,6 +15,6 @@ that follow from the answer.
 ### Understand benches and bench groups
 - **What the page says:** A **Bench** is a collection of apps and sites. All sites on a **Bench** share the same configuration, such as the version of apps, or version of dependencies.
 - **It covers:** **When is a Bench created?**, **Bench confusion**
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/cloud/what-are-benches-and-bench-groups
 

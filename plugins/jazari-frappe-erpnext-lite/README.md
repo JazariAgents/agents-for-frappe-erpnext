@@ -6,7 +6,7 @@ English and Arabic.
 
 This is the **Lite** edition, made for Claude's plugin directory: the same skills, agents and know-how as
 the full edition, with no code of its own, and small enough for the directory: instead of carrying a copy of
-Frappe's documentation, it points the agents to each official page online. The full edition, with the documentation
+Frappe's documentation, it links each capability to its official page. The full edition, with the documentation
 bundled, a one-page dashboard and its safety rules locked in code, is at
 https://github.com/JazariAgents/agents-for-frappe-erpnext.
 
@@ -34,7 +34,6 @@ Technologies. Frappe and ERPNext are their trademarks.
 - For changes to your data: Claude Code or the Code tab of the Claude desktop app, started in your working
   folder, so the safety copies and the `CLAUDE.md` note have a home. Cowork has not been tested with the
   note yet.
-- Web access in your Claude app, so the agents can read Frappe's official pages at docs.frappe.io.
 - Your own Claude subscription.
 
 ## Start
@@ -67,9 +66,7 @@ a second check.
 
 - **It runs** nothing of its own: no scripts, no hooks. Claude uses the connections you set up (Frappe's
   MCP server, or `frappectl` and `bench` commands that your Claude app asks you to allow).
-- **It sends** requests to the Frappe site you connect, through those connections. It also reads Frappe's
-  public documentation with Claude's web tools (docs.frappe.io, and a web search when a page has moved);
-  nothing from your site goes into those requests. Nothing is sent to Jazari Agents or anyone else. There is no telemetry.
+- **It sends** requests to the Frappe site you connect, through those connections. Nothing is sent to Jazari Agents or anyone else. There is no telemetry.
 - **It stores** everything in a `.frappe/` folder inside your own working folder: the connection details
   (never a key or a password), snapshots, and the logs. With your OK it also adds one marked note to
   `CLAUDE.md` in that folder; it changes nothing else in that file.
@@ -78,7 +75,8 @@ a second check.
 
 - 24 skills: the full edition's 23, plus `frappe-safe-change`, which holds the safety steps for every
   change. Each skill's capability table names, for every capability, the record type or call and the
-  official Frappe page it was built from, which the agent is told to read online instead of guessing. The bench
+  official Frappe page it was built from, linked for you to read; the agents work from the skill and your
+  site's own fields. The bench
   guides cover the server, and payroll, loans and data import carry recipes tested on a live site.
 - A manual in English and Arabic, on GitHub: https://github.com/JazariAgents/agents-for-frappe-erpnext/blob/main/lite-manual/Manual-EN.md (ask any agent "show the
   manual").
@@ -88,7 +86,7 @@ a second check.
 | | Lite | Full |
 |---|---|---|
 | Skills and agents | All | All |
-| Frappe's documentation | Read online, page by page | 1,612 pages bundled, readable offline |
+| Frappe's documentation | Linked from each capability | 1,612 pages bundled, readable offline |
 | Connects through | Frappe's MCP server, frappectl, the interface, bench | The same, plus an API-key helper |
 | Snapshot and your yes before a change | Rules Claude follows, reached through a note in your `CLAUDE.md` | The same rules, plus two locks in code |
 | Dashboard | A table of counts in the chat | Jazari Pulse, a one-page dashboard with six screens |

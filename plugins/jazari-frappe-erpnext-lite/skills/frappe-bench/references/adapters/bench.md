@@ -12,7 +12,7 @@ directory: use the dashboard equivalents in the frappe-cloud skill.
 
 ## Commands used by this skill
 
-| Capability | Command | Destroys? | Official page (read this) |
+| Capability | Command | Destroys? | Official page |
 |---|---|---|---|
 | Understand bench and the bench directory | `bench version` | no | https://docs.frappe.io/framework/user/en/bench |
 | Run bench CLI commands | `bench --help` | no | https://docs.frappe.io/framework/user/en/bench/bench-commands |

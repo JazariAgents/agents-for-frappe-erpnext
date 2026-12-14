@@ -12,7 +12,7 @@ directory: use the dashboard equivalents in the frappe-cloud skill.
 
 ## Commands used by this skill
 
-| Capability | Command | Destroys? | Official page (read this) |
+| Capability | Command | Destroys? | Official page |
 |---|---|---|---|
 | Create a new Frappe app | `bench new-app {app}` | no | https://docs.frappe.io/framework/user/en/tutorial/create-an-app |
 | Create a new site for an app | `bench new-site {site} --install-app {app}` | no | https://docs.frappe.io/framework/user/en/tutorial/create-a-site |

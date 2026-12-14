@@ -21,7 +21,7 @@ Statement, Cash Flow, Accounts Receivable, Accounts Payable, Trial Balance, Sale
 other standard reports. Running a report only reads. It changes nothing on the site.
 
 Building a custom report, scheduling an emailed report, ERPNext dashboards and everything in
-Insights are done in the interface, with the user, following the official page.
+Insights are done in the interface, step by step with the user.
 
 ## The one call
 
@@ -51,7 +51,7 @@ site first; never assume them.
 | Sales Analytics | `company`, `tree_type` (`Customer`), `doc_type` (`Sales Invoice`), `value_quantity` (`Value`), `from_date`, `to_date`, `range` (`Monthly`) |
 
 A report not in this table takes the filters its screen shows. Open the report in the Desk with the
-user, or read its official page, before guessing a filter name. A missing mandatory filter answers
+user before guessing a filter name. A missing mandatory filter answers
 with a validation message that names it; repeat that message to the user.
 
 ## Group by dimension

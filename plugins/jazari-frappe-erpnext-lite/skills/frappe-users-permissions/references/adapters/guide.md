@@ -19,6 +19,6 @@ that follow from the answer.
   1. Developer creates the permission type in dev mode for a DocType
   2. Developer adds permission checks in code where the action happens
   3. System Manager assigns the permission to roles in the Desk UI
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/framework/permission-types
 

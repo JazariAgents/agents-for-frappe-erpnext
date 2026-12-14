@@ -15,7 +15,7 @@ that follow from the answer.
 ### Choose a valuation method
 - **What the page says:** ERPNext values stock **perpetually**: every stock movement (receipt, issue, transfer, manufacture) updates the item's quantity *and* its monetary value in real time through the **Stock Ledger**. The **Valuation Method** decides *how the value of each outgoing unit is calculated* and therefore what your remaining invent
 - **It covers:** 1. Overview, 2. FIFO (First In, First Out), 2.1 How it works, 2.2 Worked example, 2.3 Accounting impact, 2.4 Pros, 2.5 Cons, 3. Moving Average
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/erpnext/fifo-and-moving-average
 
 ### Run perpetual inventory
@@ -24,6 +24,6 @@ that follow from the answer.
 - **Documented detail:**
   1. Accounting Of Inventory Stock
   2. Migrate to Perpetual Inventory
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/erpnext/perpetual-inventory
 

@@ -1,4 +1,4 @@
-Jazari Agents for Frappe & ERPNext Lite · v1.1.13
+Jazari Agents for Frappe & ERPNext Lite · v1.1.14
 
 # الفريق
 
@@ -193,4 +193,4 @@ Jazari Agents for Frappe & ERPNext Lite · v1.1.13
 
 … و 43 قدرة أخرى — انظر الدليل.
 
-Jazari Agents for Frappe & ERPNext Lite v1.1.13 · Jazari Agents · 2026-11-14
+Jazari Agents for Frappe & ERPNext Lite v1.1.14 · Jazari Agents · 2026-11-14

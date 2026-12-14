@@ -19,6 +19,6 @@ that follow from the answer.
   1. Create a Sales Invoice for the foreign Customer
   2. Confirm the transaction Currency and Exchange Rate
   3. Select a Price List and verify its currency and conversion rate
-- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the page above and let the user choose.
+- **Read the site's current answer before advising.** Check what this site already does, say so, then explain the alternatives from the summary above and let the user choose.
 - **Official page:** https://docs.frappe.io/erpnext/multi-currency-accounting
 
