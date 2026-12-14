@@ -8,17 +8,17 @@ Owner: **Rukaz** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Set up a company** (`setup.company`, browser mode)
-   read: https://docs.frappe.io/erpnext/company-setup
+   page: https://docs.frappe.io/erpnext/company-setup
 2. **Set the fiscal year** (`setup.fiscalyear`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/fiscal-year
+   page: https://docs.frappe.io/erpnext/fiscal-year
 3. **Set up the chart of accounts** (`setup.coa`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/chart-of-accounts
+   page: https://docs.frappe.io/erpnext/chart-of-accounts
 4. **Add and manage users** (`perm.users`, browser mode)
-   read: https://docs.frappe.io/framework/user/en/basics/users-and-permissions
+   page: https://docs.frappe.io/framework/user/en/basics/users-and-permissions
 5. **Import records from a spreadsheet** (`imp.dataimport`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/data-import
+   page: https://docs.frappe.io/erpnext/data-import
 6. **Enter opening balances** (`acc.openingbalance`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/opening-balance
+   page: https://docs.frappe.io/erpnext/opening-balance
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

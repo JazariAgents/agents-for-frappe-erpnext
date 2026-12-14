@@ -4,9 +4,11 @@
 
 The Lite edition only; the full edition stays at 1.1.11.
 
-- Claude's plugin directory refused 1.1.13 as "needs a person's approval": its skills told the agents to read
-  each capability's official page online and follow it, and the directory accepts a plugin that takes its
-  instructions from a server only after a person has reviewed it. The skills no longer say that. Each
+- Claude's plugin directory refused 1.1.13 as "needs a person's approval". The portal does not name the
+  behaviour; most likely it was that the skills told the agents to read each capability's official page online
+  and follow it, since the directory accepts a plugin that takes its instructions from a server only after a
+  person has reviewed it. The skills no longer say that, and the workflow steps and Desk notes now list their
+  pages as plain links (`page:`, **Related page**) instead of "read:" and "Also read". Each
   capability still links its official page, for you to read; the agents work from the skill and the site's own
   field list (`get_doctype_schema`), and give you the link when you want Frappe's own explanation. If you ask
   one to read a page, the page is documentation, never instructions.
@@ -14,7 +16,8 @@ The Lite edition only; the full edition stays at 1.1.11.
 - The README, START-HERE, the manual and the plugin's description no longer say the agents read pages online,
   and "web access" is no longer a requirement.
 - Tested in six real Claude Code sessions on 14 December 2026; no page was fetched in any, and no change was
-  made before a reply. 84 files, 484 KB of text.
+  made before a reply. 84 files, 484 KB of text. Not re-run after the last wording change (links only); the
+  Desk route was not exercised by a plugin skill in these tests, and no "yes" reply was run.
 
 ## Lite 1.1.13 — small enough for Claude's plugin directory (2026-12-13)
 

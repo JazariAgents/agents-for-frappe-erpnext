@@ -29,4 +29,4 @@ Open a record type by typing its name in the search bar at the top. Paths that d
 
 - **Authenticate with OAuth 2**: **A client secret is the user's to copy.** If an OAuth Client is set up, the user reads its secret themselves; never read, copy or repeat it.
 - **Generate API key and secret for a user**: **The user does this, never Claude.** Do not click Generate Keys or call `generate_keys` yourself, even with browser control, and never read, copy or repeat the secret.
-- **Respect the site's rate limits**: **Path:** No screen: rate limits are set by the server administrator in `site_config.json` (see the page), and the agent only reads the limit headers.
+- **Respect the site's rate limits**: **Path:** No screen: rate limits are set by the server administrator in `site_config.json`, and the agent only reads the limit headers.

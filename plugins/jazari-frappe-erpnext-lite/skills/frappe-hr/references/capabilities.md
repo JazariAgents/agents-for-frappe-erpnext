@@ -42,4 +42,4 @@ Every row was confirmed against an official Frappe documentation page fetched on
 Open a record type by typing its name in the search bar at the top. Paths that differ, and notes from checking these steps on a live v16.55 site:
 
 - **Automate attendance from check-ins**: **Path:** https://your-site/desk → type *Shift Type* in the search bar at the top, open the shift, and tick **Enable Auto Attendance**
-- **Run payroll**: **Also read:** https://docs.frappe.io/hr/salary-structure **Also read:** https://docs.frappe.io/hr/salary-slip
+- **Run payroll**: **Related page:** https://docs.frappe.io/hr/salary-structure **Related page:** https://docs.frappe.io/hr/salary-slip

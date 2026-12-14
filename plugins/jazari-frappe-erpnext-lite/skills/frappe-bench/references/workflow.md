@@ -8,11 +8,11 @@ Owner: **Urwah** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Back up a site** (`bench.backup`, bench mode)
-   read: https://docs.frappe.io/framework/user/en/bench/reference/backup
+   page: https://docs.frappe.io/framework/user/en/bench/reference/backup
 2. **Restore a site from a backup** (`bench.restore`, bench mode) — FRESH BACKUP FIRST, irreversible
-   read: https://docs.frappe.io/framework/user/en/bench/reference/restore
+   page: https://docs.frappe.io/framework/user/en/bench/reference/restore
 3. **Back up a Frappe Cloud site** (`cloud.site.backup`, browser mode)
-   read: https://docs.frappe.io/cloud/sites/backups
+   page: https://docs.frappe.io/cloud/sites/backups
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

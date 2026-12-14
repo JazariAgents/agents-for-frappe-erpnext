@@ -8,15 +8,15 @@ Owner: **Imran** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Build a bill of materials** (`mfg.bom`, api mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/bill-of-materials
+   page: https://docs.frappe.io/erpnext/bill-of-materials
 2. **Plan production** (`mfg.productionplan`, api mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/production-plan
+   page: https://docs.frappe.io/erpnext/production-plan
 3. **Run a work order** (`mfg.workorder`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/work-order
+   page: https://docs.frappe.io/erpnext/work-order
 4. **Record work on a job card** (`mfg.jobcard`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/job-card
+   page: https://docs.frappe.io/erpnext/job-card
 5. **Make a stock entry** (`stock.entry`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/stock-entry
+   page: https://docs.frappe.io/erpnext/stock-entry
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

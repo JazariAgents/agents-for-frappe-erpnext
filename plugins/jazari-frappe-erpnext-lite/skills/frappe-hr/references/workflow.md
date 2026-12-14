@@ -8,13 +8,13 @@ Owner: **Anees** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Mark attendance** (`hr.attendance`, api mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/hr/attendance
+   page: https://docs.frappe.io/hr/attendance
 2. **Build a salary structure** (`hr.salarystructure`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/hr/salary-structure
+   page: https://docs.frappe.io/hr/salary-structure
 3. **Run payroll** (`hr.payrollentry`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/hr/payroll-entry
+   page: https://docs.frappe.io/hr/payroll-entry
 4. **Issue salary slips** (`hr.salaryslip`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/hr/salary-slip
+   page: https://docs.frappe.io/hr/salary-slip
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

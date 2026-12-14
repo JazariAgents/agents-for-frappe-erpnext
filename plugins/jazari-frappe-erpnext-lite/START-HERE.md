@@ -39,7 +39,7 @@ Full profiles: [Agents (English)](https://github.com/JazariAgents/agents-for-fra
 
 ## The official documentation
 
-Every capability in every skill names the official Frappe page it came from, across the framework, ERPNext, HR, CRM, Helpdesk, Insights, Cloud, Lending, Learning, Builder and the rest, with its link in the skill's capability table for you to read. The agents work from the skill and your site's own field list, not from memory, and do not fetch the pages themselves. When your site disagrees with the skill, they say so instead of guessing. The full edition carries 1,612 of these pages inside the plugin, for offline use.
+Every capability in every skill names the official Frappe page it came from, across the framework, ERPNext, HR, CRM, Helpdesk, Insights, Cloud, Lending, Learning, Builder and the rest, with its link in the skill's capability table for you to read. The agents are told to work from the skill and your site's own field list, not from memory, and not to fetch the pages themselves. When your site disagrees with the skill, they say so instead of guessing. The full edition carries 1,612 of these pages inside the plugin, for offline use.
 
 ## What you will need
 

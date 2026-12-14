@@ -8,13 +8,13 @@ Owner: **Wafir** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Import records from a spreadsheet** (`imp.dataimport`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/data-import
+   page: https://docs.frappe.io/erpnext/data-import
 2. **Update many records at once** (`imp.bulkupdate`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/bulk-update
+   page: https://docs.frappe.io/erpnext/bulk-update
 3. **Import a chart of accounts** (`imp.coaimport`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/chart-of-accounts-importer
+   page: https://docs.frappe.io/erpnext/chart-of-accounts-importer
 4. **Load opening stock** (`stock.openingstock`, browser mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/opening-stock
+   page: https://docs.frappe.io/erpnext/opening-stock
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

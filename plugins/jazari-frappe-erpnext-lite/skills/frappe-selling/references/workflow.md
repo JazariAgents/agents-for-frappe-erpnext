@@ -8,15 +8,15 @@ Owner: **Hazim** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Send a quotation** (`sell.quotation`, api mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/quotation
+   page: https://docs.frappe.io/erpnext/quotation
 2. **Confirm a sales order** (`sell.salesorder`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/sales-order
+   page: https://docs.frappe.io/erpnext/sales-order
 3. **Ship goods with a delivery note** (`sell.deliverynote`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/delivery-note
+   page: https://docs.frappe.io/erpnext/delivery-note
 4. **Raise a sales invoice** (`acc.salesinvoice`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/sales-invoice
+   page: https://docs.frappe.io/erpnext/sales-invoice
 5. **Record a payment entry** (`acc.paymententry`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/payment-entry
+   page: https://docs.frappe.io/erpnext/payment-entry
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

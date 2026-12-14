@@ -8,17 +8,17 @@ Owner: **Imran** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Create a new Frappe app** (`app.create`, bench mode)
-   read: https://docs.frappe.io/framework/user/en/tutorial/create-an-app
+   page: https://docs.frappe.io/framework/user/en/tutorial/create-an-app
 2. **Create a new site for an app** (`app.site.create`, bench mode)
-   read: https://docs.frappe.io/framework/user/en/tutorial/create-a-site
+   page: https://docs.frappe.io/framework/user/en/tutorial/create-a-site
 3. **Create a DocType** (`doctype.create`, browser mode)
-   read: https://docs.frappe.io/framework/user/en/tutorial/create-a-doctype
+   page: https://docs.frappe.io/framework/user/en/tutorial/create-a-doctype
 4. **Pick the right field type** (`doctype.fieldtypes`, browser mode)
-   read: https://docs.frappe.io/framework/user/en/basics/doctypes/fieldtypes
+   page: https://docs.frappe.io/framework/user/en/basics/doctypes/fieldtypes
 5. **Write controller methods** (`doctype.controller`, guide mode)
-   read: https://docs.frappe.io/framework/user/en/tutorial/controller-methods
+   page: https://docs.frappe.io/framework/user/en/tutorial/controller-methods
 6. **Run migrations after an update** (`bench.migrate`, bench mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/framework/user/en/bench/reference/migrate
+   page: https://docs.frappe.io/framework/user/en/bench/reference/migrate
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

@@ -8,15 +8,15 @@ Owner: **Mizan** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Raise a material request** (`buy.materialrequest`, api mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/material-request
+   page: https://docs.frappe.io/erpnext/material-request
 2. **Place a purchase order** (`buy.purchaseorder`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/purchase-order
+   page: https://docs.frappe.io/erpnext/purchase-order
 3. **Receive goods** (`buy.purchasereceipt`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/purchase-receipt
+   page: https://docs.frappe.io/erpnext/purchase-receipt
 4. **Record a purchase invoice** (`acc.purchaseinvoice`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/purchase-invoice
+   page: https://docs.frappe.io/erpnext/purchase-invoice
 5. **Record a payment entry** (`acc.paymententry`, api mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/payment-entry
+   page: https://docs.frappe.io/erpnext/payment-entry
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

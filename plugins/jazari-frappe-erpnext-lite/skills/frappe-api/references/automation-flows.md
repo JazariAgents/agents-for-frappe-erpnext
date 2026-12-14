@@ -137,7 +137,7 @@ site rather than trusting this table alone.
   number) and `branch` (`If` or `Else`).
 - Text parameters accept `{{ doc.fieldname }}`. Recipients accept `@owner` and `@assignees`.
 - To act on a linked record instead of the one that triggered the flow, declare it under
-  `relationships` and set the step's `target`. The official *Steps and Actions* page shows how.
+  `relationships` and set the step's `target`.
 
 ## Who the flow acts as
 

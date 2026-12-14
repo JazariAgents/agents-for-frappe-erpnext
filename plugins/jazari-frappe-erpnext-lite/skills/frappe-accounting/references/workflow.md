@@ -8,15 +8,15 @@ Owner: **Mizan** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Reconcile the bank** (`acc.bankreconciliation`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/bank-reconciliation
+   page: https://docs.frappe.io/erpnext/bank-reconciliation
 2. **Reconcile payments against invoices** (`acc.paymentreconciliation`, browser mode) — SNAPSHOT FIRST, reversible
-   read: https://docs.frappe.io/erpnext/payment-reconciliation
+   page: https://docs.frappe.io/erpnext/payment-reconciliation
 3. **Produce a balance sheet** (`rep.balancesheet`, browser mode)
-   read: https://docs.frappe.io/erpnext/balance-sheet
+   page: https://docs.frappe.io/erpnext/balance-sheet
 4. **Produce a profit and loss report** (`rep.pandl`, browser mode)
-   read: https://docs.frappe.io/erpnext/profit-and-loss-report
+   page: https://docs.frappe.io/erpnext/profit-and-loss-report
 5. **Close an accounting period** (`acc.periodclose`, browser mode) — SNAPSHOT FIRST, irreversible
-   read: https://docs.frappe.io/erpnext/period-closing-voucher
+   page: https://docs.frappe.io/erpnext/period-closing-voucher
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

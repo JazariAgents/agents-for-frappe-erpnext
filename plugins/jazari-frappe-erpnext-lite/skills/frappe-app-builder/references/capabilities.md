@@ -47,8 +47,8 @@ Every row was confirmed against an official Frappe documentation page fetched on
 
 Open a record type by typing its name in the search bar at the top. Paths that differ, and notes from checking these steps on a live v16.55 site:
 
-- **Create a DocType**: **Also read:** https://docs.frappe.io/framework/user/en/basics/doctypes
+- **Create a DocType**: **Related page:** https://docs.frappe.io/framework/user/en/basics/doctypes
 - **Set how documents are named**: **On this screen:** Naming is set on the DocType form; rules that apply to existing DocTypes are **Document Naming Rule** records.
 - **Build a print format**: **PDF engine:** how the format comes out as a PDF depends on **Print Settings → PDF Generator** (`wkhtmltopdf`, `chrome` or `PlutoPrint`). Sites created on Frappe 16.55 or later start on `chrome`. Check a real PDF, not only the screen preview, before calling a format finished.
-- **Set up an approval workflow**: **Also read:** https://docs.frappe.io/erpnext/easy-steps-to-setup-workflow **Also read:** https://docs.frappe.io/erpnext/workflows
+- **Set up an approval workflow**: **Related page:** https://docs.frappe.io/erpnext/easy-steps-to-setup-workflow **Related page:** https://docs.frappe.io/erpnext/workflows
 - **Design an app screen in Frappe Studio**: **Path:** https://your-site/studio (Frappe Studio), the *Editor Interface* screen **Not checked on a live site:** the Studio app was not on the test site; this path is the documentation's.

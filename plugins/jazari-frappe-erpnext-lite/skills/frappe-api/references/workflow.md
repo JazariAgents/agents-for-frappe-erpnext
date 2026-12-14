@@ -8,11 +8,11 @@ Owner: **Urwah** · verified: documentation; the screens, record types and API c
 
 ## Steps
 1. **Test the site connection** (`api.connect`, api mode)
-   read: https://docs.frappe.io/framework/user/en/api/rest
+   page: https://docs.frappe.io/framework/user/en/api/rest
 2. **Sign in through Frappe's MCP connector or frappectl** (see **frappe-connect**; this edition never handles a key)
-   read: https://docs.frappe.io/framework/user/en/api/rest
+   page: https://docs.frappe.io/framework/user/en/api/rest
 3. **Read DocType metadata to discover a site's schema** (`api.doctype.meta`, api mode)
-   read: https://docs.frappe.io/framework/user/en/guides/integration/rest_api
+   page: https://docs.frappe.io/framework/user/en/guides/integration/rest_api
 
 ## Failure modes
 - HTTP 403: the signed-in user lacks the role for that DocType — say which role is missing, do not retry blindly

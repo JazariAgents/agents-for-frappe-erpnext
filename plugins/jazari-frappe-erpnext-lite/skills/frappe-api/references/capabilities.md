@@ -49,6 +49,6 @@ Open a record type by typing its name in the search bar at the top. Paths that d
 
 - **Authenticate with OAuth 2**: **A client secret is the user's to copy.** If an OAuth Client is set up, the user reads its secret themselves; never read, copy or repeat it.
 - **Generate API key and secret for a user**: **The user does this, never Claude.** Do not click Generate Keys or call `generate_keys` yourself, even with browser control, and never read, copy or repeat the secret.
-- **Respect the site's rate limits**: **Path:** No screen: rate limits are set by the server administrator in `site_config.json` (see the page), and the agent only reads the limit headers.
-- **Publish and listen to realtime events**: **Path:** No screen: realtime events are used from app code (see the page); there is nothing to click.
+- **Respect the site's rate limits**: **Path:** No screen: rate limits are set by the server administrator in `site_config.json`, and the agent only reads the limit headers.
+- **Publish and listen to realtime events**: **Path:** No screen: realtime events are used from app code; there is nothing to click.
 - **Build, test and switch on an Automation Flow**: **Path:** https://your-site/app → type **Automation Flow** in the search box at the top → **New** (Frappe v16.36 and later) **Before ticking Enabled, and only after the user's yes:** say what the flow will do on its own and who it acts as (Run As is Automation User, which is Administrator unless changed). See `references/automation-flows.md`. **Reversibility:** irreversible once enabled (what it sends cannot be recalled); the flow itself is switched off again by clearing Enabled

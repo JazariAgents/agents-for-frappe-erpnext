@@ -41,4 +41,4 @@ Every row was confirmed against an official Frappe documentation page fetched on
 
 Open a record type by typing its name in the search bar at the top. Paths that differ, and notes from checking these steps on a live v16.55 site:
 
-- **Sell at the point of sale**: **On this screen:** Set up a **POS Profile** first; the Point of Sale screen asks for one. **Also read:** https://docs.frappe.io/erpnext/point-of-sale/setup **Also read:** https://docs.frappe.io/erpnext/pos-workflows
+- **Sell at the point of sale**: **On this screen:** Set up a **POS Profile** first; the Point of Sale screen asks for one. **Related page:** https://docs.frappe.io/erpnext/point-of-sale/setup **Related page:** https://docs.frappe.io/erpnext/pos-workflows
